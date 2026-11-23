@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="IMS.BLL/IMS.BLL.csproj" />
+  <Project Path="IMS.DAL/IMS.DAL.csproj" />
+  <Project Path="IMS.Models/IMS.Models.csproj" />
+  <Project Path="IMS.MyInventory/IMS.WEB.csproj" />
+</Solution>

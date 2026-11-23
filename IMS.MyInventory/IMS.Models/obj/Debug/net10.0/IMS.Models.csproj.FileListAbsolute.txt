@@ -1,0 +1,14 @@
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\bin\Debug\net10.0\IMS.Models.deps.json
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\bin\Debug\net10.0\IMS.Models.dll
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\bin\Debug\net10.0\IMS.Models.pdb
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\obj\Debug\net10.0\IMS.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\obj\Debug\net10.0\IMS.Models.AssemblyInfoInputs.cache
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\obj\Debug\net10.0\IMS.Models.AssemblyInfo.cs
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\obj\Debug\net10.0\IMS.Models.csproj.CoreCompileInputs.cache
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\obj\Debug\net10.0\IMS.Models.sourcelink.json
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\obj\Debug\net10.0\IMS.Models.dll
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\obj\Debug\net10.0\refint\IMS.Models.dll
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\obj\Debug\net10.0\IMS.Models.pdb
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\obj\Debug\net10.0\ref\IMS.Models.dll
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\obj\Debug\net10.0\IMS.Models.csproj.Up2Date
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.Models\obj\Debug\net10.0\IMS.Models.csproj.AssemblyReference.cache
