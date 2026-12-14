@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IMS.BLL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+63daa0ded812316dfb65fdf742a307fb783c6192")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce45f65bd44b67d409d5297a13b26fc2fb78f199")]
 [assembly: System.Reflection.AssemblyProductAttribute("IMS.BLL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IMS.BLL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

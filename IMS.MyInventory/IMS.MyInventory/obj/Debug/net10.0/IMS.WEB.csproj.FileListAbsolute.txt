@@ -238,3 +238,15 @@ C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IM
 C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\bin\Debug\net10.0\libman.json
 C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\compressed\uesbtaid0x-{0}-ru2cxr19xd-ru2cxr19xd.gz
 C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\compressed\436l3ie2eu-{0}-wvublzrdv8-wvublzrdv8.gz
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\bin\Debug\net10.0\IMS.WEB.runtimeconfig.dev.json
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\compressed\x630ugh9fu-{0}-rjdcloqhyr-rjdcloqhyr.gz
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\compressed\08d4qj78md-{0}-jmjo9s32h2-jmjo9s32h2.gz
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\compressed\zg21jnd28t-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+C:\.NET iti\بروجكتاتي\My-inventory-management-system\IMS.MyInventory\IMS.MyInventory\obj\Debug\net10.0\compressed\nshqh0ekm2-{0}-s4lgjzma9z-s4lgjzma9z.gz
