@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IMS.WEB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce45f65bd44b67d409d5297a13b26fc2fb78f199")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b4d73c1a371d373d51956a894a2aaf0941d15b5a")]
 [assembly: System.Reflection.AssemblyProductAttribute("IMS.WEB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IMS.WEB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
