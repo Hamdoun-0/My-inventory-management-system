@@ -105,18 +105,22 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedHeight": 292,
-          "SelectedChildIndex": 0,
+          "DockedHeight": 214,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "ProductOptionValue.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductOptionValue.cs",
               "RelativeDocumentMoniker": "IMS.Models\\ProductOptionValue.cs",
-              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductOptionValue.cs*",
-              "RelativeToolTip": "IMS.Models\\ProductOptionValue.cs*",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAiwBQAAAAnAAAAAAAAAA==",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductOptionValue.cs",
+              "RelativeToolTip": "IMS.Models\\ProductOptionValue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T16:15:54.24Z",
               "EditorCaption": "",
@@ -128,12 +132,11 @@
               "Title": "ProductOption.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductOption.cs",
               "RelativeDocumentMoniker": "IMS.Models\\ProductOption.cs",
-              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductOption.cs*",
-              "RelativeToolTip": "IMS.Models\\ProductOption.cs*",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductOption.cs",
+              "RelativeToolTip": "IMS.Models\\ProductOption.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAA1wAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T16:08:06.226Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -142,12 +145,11 @@
               "Title": "ProductImage.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductImage.cs",
               "RelativeDocumentMoniker": "IMS.Models\\ProductImage.cs",
-              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductImage.cs*",
-              "RelativeToolTip": "IMS.Models\\ProductImage.cs*",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductImage.cs",
+              "RelativeToolTip": "IMS.Models\\ProductImage.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T11:14:03.801Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -156,17 +158,12 @@
               "Title": "ProductVariant.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductVariant.cs",
               "RelativeDocumentMoniker": "IMS.Models\\ProductVariant.cs",
-              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductVariant.cs*",
-              "RelativeToolTip": "IMS.Models\\ProductVariant.cs*",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductVariant.cs",
+              "RelativeToolTip": "IMS.Models\\ProductVariant.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAA7wBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T10:52:25.433Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
             {
               "$type": "Document",
@@ -187,12 +184,11 @@
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Product.cs",
               "RelativeDocumentMoniker": "IMS.Models\\Product.cs",
-              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Product.cs*",
-              "RelativeToolTip": "IMS.Models\\Product.cs*",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Product.cs",
+              "RelativeToolTip": "IMS.Models\\Product.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAIwBgAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-28T09:51:45.669Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -219,7 +215,6 @@
               "ViewState": "AgIAABEAAAAAAAAAAAA3wA4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-03T14:35:56.451Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -280,12 +275,11 @@
               "Title": "Category.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Category.cs",
               "RelativeDocumentMoniker": "IMS.Models\\Category.cs",
-              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Category.cs*",
-              "RelativeToolTip": "IMS.Models\\Category.cs*",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Category.cs",
+              "RelativeToolTip": "IMS.Models\\Category.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-28T09:38:26.196Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -434,7 +428,7 @@
           ]
         },
         {
-          "DockedHeight": 92,
+          "DockedHeight": 170,
           "SelectedChildIndex": -1,
           "Children": [
             {

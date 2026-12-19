@@ -17,7 +17,6 @@ namespace IMS.Models
         // Optional color code, for example #171717
         public string? ColorCode {  get; set; }
 
-
         // Controls the order of values
         public int DisplayOrder { get; set; }
 

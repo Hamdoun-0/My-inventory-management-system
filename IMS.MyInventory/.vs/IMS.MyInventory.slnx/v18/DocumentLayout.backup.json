@@ -3,6 +3,30 @@
   "WorkspaceRootPath": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|c:\\.net iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\my-inventory-management-system\\ims.myinventory\\ims.models\\productoptionvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|solutionrelative:ims.models\\productoptionvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|c:\\.net iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\my-inventory-management-system\\ims.myinventory\\ims.models\\productoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|solutionrelative:ims.models\\productoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|c:\\.net iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\my-inventory-management-system\\ims.myinventory\\ims.models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|solutionrelative:ims.models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|c:\\.net iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\my-inventory-management-system\\ims.myinventory\\ims.models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|solutionrelative:ims.models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|c:\\.net iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\my-inventory-management-system\\ims.myinventory\\ims.models\\productvariant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|solutionrelative:ims.models\\productvariant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|c:\\.net iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\my-inventory-management-system\\ims.myinventory\\ims.models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|solutionrelative:ims.models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4890815D-1261-AC1E-5D45-26C25F119F6F}|IMS.MyInventory\\IMS.WEB.csproj|c:\\.net iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\my-inventory-management-system\\ims.myinventory\\ims.myinventory\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4890815D-1261-AC1E-5D45-26C25F119F6F}|IMS.MyInventory\\IMS.WEB.csproj|solutionrelative:ims.myinventory\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -17,14 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{4890815D-1261-AC1E-5D45-26C25F119F6F}|IMS.MyInventory\\IMS.WEB.csproj|c:\\.net iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\my-inventory-management-system\\ims.myinventory\\ims.myinventory\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{4890815D-1261-AC1E-5D45-26C25F119F6F}|IMS.MyInventory\\IMS.WEB.csproj|solutionrelative:ims.myinventory\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|c:\\.net iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\my-inventory-management-system\\ims.myinventory\\ims.models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|solutionrelative:ims.models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|c:\\.net iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\my-inventory-management-system\\ims.myinventory\\ims.models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6AF6F26C-4E1C-AFB5-29F9-23A44359CE80}|IMS.Models\\IMS.Models.csproj|solutionrelative:ims.models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1D8F2254-ED49-AE16-AD98-2F9262D1FF3F}|IMS.DAL\\IMS.DAL.csproj|c:\\.net iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\my-inventory-management-system\\ims.myinventory\\ims.dal\\repositories\\implementations\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -89,8 +105,8 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedHeight": 292,
-          "SelectedChildIndex": 3,
+          "DockedHeight": 214,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -98,20 +114,60 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "IMS.MyInventory\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "IMS.MyInventory\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAADUAAAAAAAAAAAAAADIAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-05T14:15:05.901Z",
+              "DocumentIndex": 0,
+              "Title": "ProductOptionValue.cs",
+              "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductOptionValue.cs",
+              "RelativeDocumentMoniker": "IMS.Models\\ProductOptionValue.cs",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductOptionValue.cs*",
+              "RelativeToolTip": "IMS.Models\\ProductOptionValue.cs*",
+              "ViewState": "AgIAABQAAAAAAAAAAAA9wAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:15:54.24Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
+              "Title": "ProductOption.cs",
+              "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductOption.cs",
+              "RelativeDocumentMoniker": "IMS.Models\\ProductOption.cs",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductOption.cs",
+              "RelativeToolTip": "IMS.Models\\ProductOption.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:08:06.226Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "IMS.Models\\ProductImage.cs",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductImage.cs",
+              "RelativeToolTip": "IMS.Models\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T11:14:03.801Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductVariant.cs",
+              "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductVariant.cs",
+              "RelativeDocumentMoniker": "IMS.Models\\ProductVariant.cs",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\ProductVariant.cs",
+              "RelativeToolTip": "IMS.Models\\ProductVariant.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA7wBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T10:52:25.433Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\Views\\Category\\Edit.cshtml",
               "RelativeDocumentMoniker": "IMS.MyInventory\\Views\\Category\\Edit.cshtml",
@@ -124,21 +180,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Product.cs",
+              "RelativeDocumentMoniker": "IMS.Models\\Product.cs",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Product.cs",
+              "RelativeToolTip": "IMS.Models\\Product.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T09:51:45.669Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "IMS.MyInventory\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "IMS.MyInventory\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAADIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-05T14:15:05.901Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "CategoryController.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\Controllers\\CategoryController.cs",
               "RelativeDocumentMoniker": "IMS.MyInventory\\Controllers\\CategoryController.cs",
               "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\Controllers\\CategoryController.cs",
               "RelativeToolTip": "IMS.MyInventory\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAswFMAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wA4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-03T14:35:56.451Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\Views\\Category\\Index.cshtml",
               "RelativeDocumentMoniker": "IMS.MyInventory\\Views\\Category\\Index.cshtml",
@@ -151,7 +232,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "CategoryService.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.BLL\\Services\\Implementations\\CategoryService.cs",
               "RelativeDocumentMoniker": "IMS.BLL\\Services\\Implementations\\CategoryService.cs",
@@ -164,7 +245,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "CategoryRepository.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.DAL\\Repositories\\Implementations\\CategoryRepository.cs",
               "RelativeDocumentMoniker": "IMS.DAL\\Repositories\\Implementations\\CategoryRepository.cs",
@@ -177,7 +258,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 9,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\Views\\Category\\Create.cshtml",
               "RelativeDocumentMoniker": "IMS.MyInventory\\Views\\Category\\Create.cshtml",
@@ -196,14 +277,14 @@
               "RelativeDocumentMoniker": "IMS.Models\\Category.cs",
               "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Category.cs",
               "RelativeToolTip": "IMS.Models\\Category.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-28T09:38:26.196Z",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 19,
               "Title": "IMS.BLL.csproj",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.BLL\\IMS.BLL.csproj",
               "RelativeDocumentMoniker": "IMS.BLL\\IMS.BLL.csproj",
@@ -216,7 +297,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.DAL\\Context\\AppDbContext.cs",
               "RelativeDocumentMoniker": "IMS.DAL\\Context\\AppDbContext.cs",
@@ -229,7 +310,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 21,
               "Title": "IMS.DAL.csproj",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.DAL\\IMS.DAL.csproj",
               "RelativeDocumentMoniker": "IMS.DAL\\IMS.DAL.csproj",
@@ -242,7 +323,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 16,
               "Title": "ICategoryRepository.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.DAL\\Repositories\\Interfaces\\ICategoryRepository.cs",
               "RelativeDocumentMoniker": "IMS.DAL\\Repositories\\Interfaces\\ICategoryRepository.cs",
@@ -255,7 +336,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\Program.cs",
               "RelativeDocumentMoniker": "IMS.MyInventory\\Program.cs",
@@ -268,7 +349,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "ICategoryService.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.BLL\\Services\\Interfaces\\ICategoryService.cs",
               "RelativeDocumentMoniker": "IMS.BLL\\Services\\Interfaces\\ICategoryService.cs",
@@ -281,7 +362,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\appsettings.json",
               "RelativeDocumentMoniker": "IMS.MyInventory\\appsettings.json",
@@ -294,20 +375,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Product.cs",
-              "RelativeDocumentMoniker": "IMS.Models\\Product.cs",
-              "ToolTip": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Product.cs",
-              "RelativeToolTip": "IMS.Models\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T09:51:45.669Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 22,
               "Title": "20261028133542_InitialCreate.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.DAL\\Migrations\\20261028133542_InitialCreate.cs",
               "RelativeDocumentMoniker": "IMS.DAL\\Migrations\\20261028133542_InitialCreate.cs",
@@ -320,7 +388,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 18,
               "Title": "IMS.WEB.csproj",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\IMS.WEB.csproj",
               "RelativeDocumentMoniker": "IMS.MyInventory\\IMS.WEB.csproj",
@@ -333,7 +401,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 23,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.MyInventory\\appsettings.Development.json",
               "RelativeDocumentMoniker": "IMS.MyInventory\\appsettings.Development.json",
@@ -346,7 +414,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 17,
               "Title": "Supplier.cs",
               "DocumentMoniker": "C:\\.NET iti\\\u0628\u0631\u0648\u062C\u0643\u062A\u0627\u062A\u064A\\My-inventory-management-system\\IMS.MyInventory\\IMS.Models\\Supplier.cs",
               "RelativeDocumentMoniker": "IMS.Models\\Supplier.cs",
@@ -360,7 +428,7 @@
           ]
         },
         {
-          "DockedHeight": 92,
+          "DockedHeight": 170,
           "SelectedChildIndex": -1,
           "Children": [
             {
