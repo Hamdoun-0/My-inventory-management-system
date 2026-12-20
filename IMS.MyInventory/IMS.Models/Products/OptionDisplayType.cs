@@ -1,10 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace IMS.Models
+﻿namespace IMS.Models
 {
-    internal class OptionDisplayType
+    public enum OptionDisplayType
     {
+        Text,
+        Color,
+        Image
     }
 }

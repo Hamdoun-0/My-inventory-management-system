@@ -1,25 +1,35 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using System.Collections.Generic;
 
 namespace IMS.Models
 {
     public class ProductOptionValue
     {
-        public int Id {  get; set; }
-        public int OptionId {  get; set; }//forign key
-        public ProductOption? ProductOption { get; set; }//navigate
+        public int Id { get; set; }
 
+        // Foreign Key
+        public int ProductOptionId { get; set; }
 
-        // Actual choice: Black, Red, Small, Large...
+        // Navigation Property
+        public ProductOption? ProductOption { get; set; }
+
+        // Owner-defined value title
         public string Value { get; set; } = string.Empty;
 
-        // Optional color code, for example #171717
-        public string? ColorCode {  get; set; }
+        // Used when DisplayType is Color
+        public string? ColorCode { get; set; }
+
+        // Used when DisplayType is Image
+        public string? SelectionImageUrl { get; set; }
 
         // Controls the order of values
         public int DisplayOrder { get; set; }
 
-        
+        // Variants that use this value
+        public ICollection<ProductVariantOptionValue> ProductVariantOptions { get; set; }
+            = new List<ProductVariantOptionValue>();
+
+        // Gallery images associated with this option value
+        public ICollection<ProductImage> Images { get; set; }
+            = new List<ProductImage>();
     }
 }

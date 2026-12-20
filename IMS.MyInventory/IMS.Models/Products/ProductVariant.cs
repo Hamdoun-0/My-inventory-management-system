@@ -1,25 +1,28 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using System.Collections.Generic;
+using Microsoft.EntityFrameworkCore;
 
 namespace IMS.Models
 {
     public class ProductVariant
     {
         public int Id { get; set; }
-        public string SKU {  get; set; } = string.Empty;
-        public string? Color {  get; set; }
-        public string? Size { get; set; }
-        public decimal Price { get; set; }
-        public int Qunatity { get; set; }
-        public int ProductId {  get; set; }//Foreign Key from product
 
-        // Navigate from ProductVariant To Product
+        // Foreign Key
+        public int ProductId { get; set; }
+
+        // Navigation Property
         public Product? Product { get; set; }
 
-        public ICollection<ProductImage> Images { get; set; }
-         = new List<ProductImage>();
+        // Stock Keeping Unit
+        public string SKU { get; set; } = string.Empty;
 
+        [Precision(18, 2)]
+        public decimal Price { get; set; }
 
+        public int Quantity { get; set; }
+
+        // Option values belonging to this variant
+        public ICollection<ProductVariantOptionValue> OptionValues { get; set; }
+            = new List<ProductVariantOptionValue>();
     }
 }

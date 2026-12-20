@@ -1,32 +1,29 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using Microsoft.EntityFrameworkCore;
+﻿using System.Collections.Generic;
 
 namespace IMS.Models
 {
     public class Product
     {
-        public int Id { get; set; } // primarykey (for proudctVariant)
+        public int Id { get; set; }
+
         public string Name { get; set; } = string.Empty;
-       
 
-        public int CategoryId {  get; set; }// foreign Key
+        // Foreign Key
+        public int CategoryId { get; set; }
 
-        //navigate from a PRODUCT object TO its CATEGORY object.
-        public Category? Category { get; set; } 
+        // Navigation Property
+        public Category? Category { get; set; }
 
-        //collection of variants for a certain product
+        // All variants belonging to this product
         public ICollection<ProductVariant> ProductVariants { get; set; }
-        = new List<ProductVariant>();
-        
-        //collection of Images for certain product
+            = new List<ProductVariant>();
+
+        // General and option-specific product images
         public ICollection<ProductImage> ProductImages { get; set; }
-        =new List<ProductImage>();
+            = new List<ProductImage>();
 
-        public ICollection<ProductOption> Options{ get; set; }
-         = new List<ProductOption>();
-
-
+        // Options such as Color, Size, Rice Type, etc.
+        public ICollection<ProductOption> Options { get; set; }
+            = new List<ProductOption>();
     }
 }

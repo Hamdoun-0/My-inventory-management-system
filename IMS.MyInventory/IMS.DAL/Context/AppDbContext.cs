@@ -1,5 +1,4 @@
 ﻿using IMS.Models;
-using IMS.Models.Products;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
@@ -14,7 +13,19 @@ namespace IMS.DAL.Context
 
         }
         public DbSet<Category> Categories { get; set; }
+
+        //Products Entities
         public DbSet<Product> Products { get; set; }
+        public DbSet<ProductOption> ProductOptions { get; set; }
+        public DbSet<ProductOptionValue> ProductOptionValues { get; set; }
+        public DbSet<ProductVariant> ProductVariants { get; set; }
+        public DbSet<ProductVariantOptionValue> ProductVariantOptionValues { get; set; }
+        public DbSet<ProductImage> ProductImages { get; set; }
+
+
+
+
+
         public DbSet<Supplier> Suppliers { get; set; }
         public DbSet<StockTransaction> StockTransactions { get; set; }
 
