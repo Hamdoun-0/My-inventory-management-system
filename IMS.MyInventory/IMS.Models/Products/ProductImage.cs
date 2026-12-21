@@ -1,4 +1,6 @@
-﻿namespace IMS.Models
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace IMS.Models
 {
     public class ProductImage
     {
@@ -14,8 +16,8 @@
         public int? ProductOptionValueId { get; set; }
 
         // Navigation Property
-        public ProductOptionValue? ProductOptionValue { get; set; }
-
+        [Required(ErrorMessage = "Image URL is required.")]
+        [StringLength(2048, ErrorMessage = "Image URL cannot exceed 2048 characters.")]
         public string ImageUrl { get; set; } = string.Empty;
 
         public string? AltText { get; set; }

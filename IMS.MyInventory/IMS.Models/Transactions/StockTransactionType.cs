@@ -1,10 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace IMS.Models.Transactions
+﻿namespace IMS.Models
 {
-    internal class StockTransactionType
+    public enum StockTransactionType
     {
+        StockIn = 1,
+        StockOut = 2,
+        Adjustment = 3
     }
 }

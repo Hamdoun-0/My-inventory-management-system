@@ -1,5 +1,7 @@
-﻿using System.Collections.Generic;
+﻿using IMS.Models.Transactions;
 using Microsoft.EntityFrameworkCore;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
 
 namespace IMS.Models
 {
@@ -14,15 +16,26 @@ namespace IMS.Models
         public Product? Product { get; set; }
 
         // Stock Keeping Unit
-        public string SKU { get; set; } = string.Empty;
+        [StringLength(50, ErrorMessage = "SKU cannot exceed 50 characters.")]
+        public string SKU { get; set; } 
 
+        // Price must be zero or greater.
+        [Range(typeof(decimal), "0", "9999999999999999.99",
+            ErrorMessage = "Price cannot be negative.")]
         [Precision(18, 2)]
         public decimal Price { get; set; }
 
+        // Available stock quantity cannot be negative.
+        [Range(0, int.MaxValue,
+            ErrorMessage = "Quantity cannot be negative.")]
         public int Quantity { get; set; }
 
         // Option values belonging to this variant
         public ICollection<ProductVariantOptionValue> OptionValues { get; set; }
             = new List<ProductVariantOptionValue>();
+
+        // Transactions belonging to this variant
+        public ICollection<StockTransaction> StockTransactions { get; set; }
+            = new List<StockTransaction>();
     }
 }
