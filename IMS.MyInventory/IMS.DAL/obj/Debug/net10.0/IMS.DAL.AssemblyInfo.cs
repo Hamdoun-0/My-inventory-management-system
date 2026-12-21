@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IMS.DAL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f52a7ee308185324d54cd8ec2d2d14513e8e299b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07d5e3b2592935fcda81cda35aff2fe09988c89c")]
 [assembly: System.Reflection.AssemblyProductAttribute("IMS.DAL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IMS.DAL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
