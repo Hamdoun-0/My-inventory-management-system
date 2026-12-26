@@ -14,10 +14,10 @@ namespace IMS.Models
 
         // Navigation Property
         public Product? Product { get; set; }
-
+         
         // Stock Keeping Unit
         [StringLength(50, ErrorMessage = "SKU cannot exceed 50 characters.")]
-        public string SKU { get; set; } 
+        public string? SKU { get; set; }
 
         // Price must be zero or greater.
         [Range(typeof(decimal), "0", "9999999999999999.99",

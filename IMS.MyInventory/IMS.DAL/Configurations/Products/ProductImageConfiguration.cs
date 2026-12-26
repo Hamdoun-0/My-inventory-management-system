@@ -30,8 +30,8 @@ namespace IMS.DAL.Configurations.Products
                     "CK_ProductImages_DisplayOrder",
                     "[DisplayOrder] >= 0");
                 t.HasCheckConstraint(
-    "CK_ProductImages_ImageUrl",
-    "LEN(LTRIM(RTRIM([ImageUrl]))) > 0");
+                    "CK_ProductImages_ImageUrl",
+                    "LEN(LTRIM(RTRIM([ImageUrl]))) > 0");
             });
 
             // At most one primary general image per product.

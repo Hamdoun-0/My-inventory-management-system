@@ -29,14 +29,19 @@ namespace IMS.DAL.Configurations.StockTransactions
                 // Quantity must be positive
                 t.HasCheckConstraint(
                     "CK_StockTransactions_Quantity",
-                    "[Quantity] > 0");
+                    "[Quantity] >= 0");
                 // Prevent invalid TransactionType values in the database
                 t.HasCheckConstraint(
                     "CK_StockTransactions_TransactionType",
                     "[TransactionType] IN (1, 2, 3)");
             });
-           
-           
+
+            // Automatically assign the current UTC date and time.
+            builder.Property(st => st.TransactionDate)
+                .IsRequired()
+                .HasDefaultValueSql("SYSUTCDATETIME()");
+
+
         }
     }
 }
